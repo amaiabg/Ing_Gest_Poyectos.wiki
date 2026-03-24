@@ -60,7 +60,7 @@ Se caracteriza por equipos autogestionados que colaboran activamente y comparten
 La calidad del producto depende del conocimiento tácito de las personas (experiencia, habilidades y colaboración), no solo de los procesos.
 En conjunto, Scrum favorece la flexibilidad, la mejora continua y la entrega constante de valor, siendo ideal para entornos inciertos o con requisitos cambiantes.
 
-#ENLACES DE INTERÉS
+# ENLACES DE INTERÉS
 https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/
 https://agilevel.com
 https://www.youtube.com/watch?v=SIZfzLRGYBA
