@@ -1,4 +1,4 @@
-# Resumen
+# RESUMEN
 ## Agilidad
 La agilidad es una respuesta a las limitaciones de la gestión de proyectos tradicional, que está basada en una planificación rígida, presupuestos, plazos cerrados, etc. Esta falla en entornos caracterizados por cambios constantes e innovación. 
 Frente a esto la agilidad propone empezar con un producto mínimo viable, adaptarse continuamente a los cambios y priorizar la flexibilidad frente a la planificación rígida.
