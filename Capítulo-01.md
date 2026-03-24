@@ -42,6 +42,10 @@ Scrum: Modelo de desarrollo ágil caracterizado por equipos autónomos y autoges
 ## T
 Tesis, antítesis y síntesis: Patrón dialéctico usado para describir la evolución del conocimiento.
 
+# DIAGRAMA
+<img width="809" height="394" alt="Captura de pantalla 2026-03-24 181435" src="https://github.com/user-attachments/assets/e9e52f1b-6d32-4e67-b447-d5b44da4cc04" />
+
+
 # PREGUNTAS DE COMPRENSIÓN
 ## 1.	¿Cuál es el objetivo principal del manual y a qué audiencia está dirigido?
 El manual tiene como objetivo explicar cómo implantar y mejorar Scrum aplicado a la gestión ágil de proyectos, equipos y organizaciones. Está dirigido a todas las personas interesadas en conocer el modelo de gestión ágil Scrum, ya sea para aplicarlo en su trabajo diario o en el de su equipo, o para aprender a gestionar de forma ágil en diversos proyectos.
@@ -55,3 +59,8 @@ Scrum es un marco ágil basado en desarrollo incremental e iterativo mediante sp
 Se caracteriza por equipos autogestionados que colaboran activamente y comparten responsabilidades, alejándose de la jerarquía tradicional. Además, solapa las fases del desarrollo en lugar de seguir un proceso secuencial.
 La calidad del producto depende del conocimiento tácito de las personas (experiencia, habilidades y colaboración), no solo de los procesos.
 En conjunto, Scrum favorece la flexibilidad, la mejora continua y la entrega constante de valor, siendo ideal para entornos inciertos o con requisitos cambiantes.
+
+#ENLACES DE INTERÉS
+https://www.scrummanager.com/blog/2019/12/estimaciones-agiles-metricas-de-productividad-noestimates-y-otros-animales/
+https://agilevel.com
+https://www.youtube.com/watch?v=SIZfzLRGYBA
