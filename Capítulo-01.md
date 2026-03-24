@@ -42,13 +42,13 @@ Scrum: Modelo de desarrollo ágil caracterizado por equipos autónomos y autoges
 ## T
 Tesis, antítesis y síntesis: Patrón dialéctico usado para describir la evolución del conocimiento.
 
-##PREGUNTAS DE COMPRENSIÓN
-# 1.	¿Cuál es el objetivo principal del manual y a qué audiencia está dirigido?
+# PREGUNTAS DE COMPRENSIÓN
+## 1.	¿Cuál es el objetivo principal del manual y a qué audiencia está dirigido?
 Respuesta: El manual tiene como objetivo explicar cómo implantar y mejorar Scrum aplicado a la gestión ágil de proyectos, equipos y organizaciones. Está dirigido a todas las personas interesadas en conocer el modelo de gestión ágil Scrum, ya sea para aplicarlo en su trabajo diario o en el de su equipo, o para aprender a gestionar de forma ágil en diversos proyectos.
-# 2.	¿Qué es la gestión ágil y en qué se diferencia de la gestión predictiva?
+## 2.	¿Qué es la gestión ágil y en qué se diferencia de la gestión predictiva?
 Respuesta: La gestión ágil es un enfoque de desarrollo de proyectos que se basa en la adaptación continua al cambio, la entrega progresiva de valor y la colaboración constante con el cliente. A diferencia de la gestión predictiva, que intenta definir desde el inicio todos los requisitos, plazos y costes, la gestión ágil asume que los proyectos evolucionan y que no todo puede conocerse al principio.
 En la gestión predictiva, el éxito se mide por cumplir el plan inicial (tiempo, coste y alcance), mientras que en la gestión ágil el éxito se basa en entregar un producto útil y valioso, incluso si esto implica cambiar el plan original. Por ello, la gestión ágil es más adecuada para entornos dinámicos, como el desarrollo de software, donde los requisitos cambian con frecuencia.
-# 3.	¿En qué tipo de entornos es especialmente útil la gestión ágil según el libro?
+## 3.	¿En qué tipo de entornos es especialmente útil la gestión ágil según el libro?
 Respuesta: La gestión ágil es especialmente útil en entornos innovadores, donde hay producción de conocimiento, inestabilidad y cambios rápidos y constantes. Aunque surgió en el sector tecnológico, hoy se aplica en todo tipo de entornos innovadores, especialmente en las llamadas «empresas del conocimiento», donde el valor del producto depende más del talento de personas motivadas que de los procesos y herramientas.
-# 4.	¿Qué caracteriza a Scrum como modelo ágil?
+## 4.	¿Qué caracteriza a Scrum como modelo ágil?
 Respuesta: Scrum es un marco de trabajo ágil que se caracteriza principalmente por su enfoque en el desarrollo incremental e iterativo. El trabajo se organiza en ciclos cortos llamados sprints, en los que se desarrolla una parte funcional del producto. Además, Scrum se basa en equipos autogestionados, donde los miembros colaboran y toman decisiones sin depender de un jefe tradicional. También promueve la entrega frecuente de incrementos del producto, lo que permite obtener feedback constante y mejorar el resultado final. Otra característica clave es la colaboración continua entre el equipo y el cliente, así como la capacidad de adaptarse a cambios durante el desarrollo. Todo esto hace que Scrum sea especialmente útil en proyectos donde hay incertidumbre o evolución constante.
