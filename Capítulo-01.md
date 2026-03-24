@@ -6,7 +6,7 @@ Frente a esto la agilidad propone empezar con un producto mínimo viable, adapta
 Es un marco de trabajo ágil que se utiliza para gestionar proyectos en entornos cambiantes basándose en equipos pequeños, autónomos y multifuncionales. Se organiza en ciclos llamados sprints y se apoya en roles claros (product owner, scrum master y desarrolladores), artefactos que estructuran el trabajo (pila del producto, pila del sprint e incremento) y eventos periódicos (planificación, scrum diario, revisión y retrospectiva).
 
 
-#GLOSARIO
+# GLOSARIO
 
 ## A
 Agilidad: En el contexto empresarial, es la capacidad de responder rápidamente al cambio y a la incertidumbre. 
