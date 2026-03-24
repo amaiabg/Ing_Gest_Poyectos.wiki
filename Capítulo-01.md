@@ -9,9 +9,9 @@ Es un marco de trabajo ágil que se utiliza para gestionar proyectos en entornos
 #GLOSARIO
 
 ## A
-### Agilidad: En el contexto empresarial, es la capacidad de responder rápidamente al cambio y a la incertidumbre. 
+Agilidad: En el contexto empresarial, es la capacidad de responder rápidamente al cambio y a la incertidumbre. 
 ## C
-### Ciclo de cascada: Modelo de desarrollo secuencial donde las fases del proyecto se realizan una tras otra, y una nueva fase no comienza hasta que la anterior se ha completado por completo.
+Ciclo de cascada: Modelo de desarrollo secuencial donde las fases del proyecto se realizan una tras otra, y una nueva fase no comienza hasta que la anterior se ha completado por completo.
 
 ### Conocimiento explícito: Conocimiento que puede ser fácilmente articulado, formalizado y comunicado a través de un lenguaje formal y sistemático, como en un manual de procesos. Es la base de la producción basada en procesos.
 
