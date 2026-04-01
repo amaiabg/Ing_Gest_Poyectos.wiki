@@ -78,7 +78,7 @@ Sprint: Es el núcleo fundamental de scrum, en torno al que se organizan todos l
 
 Sprint cero: Primer sprint que suele tener objetivos como contrastar la plataforma y el diseño, realizando trabajos de diseño o desarrollo de prototipos para contrastar las herramientas o métodos de trabajo previstos antes de comenzar con los incrementos productivos.
 
-# PREGUNTAS DE COMPRENSIÓN cap01
+# PREGUNTAS DE COMPRENSIÓN 
 ## 1. ¿Cuáles son los componentes del ciclo estándar de Scrum?
 Los componentes del ciclo estándar de Scrum son:
 Roles: Desarrollador, Propietario del producto (Product Owner) y Scrum Master.
