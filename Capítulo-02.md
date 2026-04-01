@@ -77,3 +77,23 @@ Scrum master: Es el responsable del cumplimiento de las reglas del marco de scru
 Sprint: Es el núcleo fundamental de scrum, en torno al que se organizan todos los demás eventos. Es cada etapa de trabajo con un objetivo concreto dentro del proyecto. Su duración es fija y constante.
 
 Sprint cero: Primer sprint que suele tener objetivos como contrastar la plataforma y el diseño, realizando trabajos de diseño o desarrollo de prototipos para contrastar las herramientas o métodos de trabajo previstos antes de comenzar con los incrementos productivos.
+
+# PREGUNTAS DE COMPRENSIÓN cap01
+## 1. ¿Cuáles son los componentes del ciclo estándar de Scrum?
+Los componentes del ciclo estándar de Scrum son:
+Roles: Desarrollador, Propietario del producto (Product Owner) y Scrum Master.
+Artefactos: Pila del producto (Product Backlog), Pila del sprint (Sprint Backlog) e Incremento.
+Eventos: Sprint, Reunión de planificación del sprint, Scrum diario, Revisión del sprint y Retrospectiva del sprint.
+## 2. ¿Qué es el sprint y cuál es su duración recomendada?
+El sprint es cada ciclo de desarrollo o iteración, al final del cual se entrega una parte operativa del producto llamada incremento. La duración recomendada es de una a seis semanas, aunque se sugiere que no exceda de un mes (4 semanas).
+## 3. ¿En qué consiste el Scrum diario y cuál es su duración?
+El Scrum diario (también llamado stand-up meeting o reunión de pie) es una reunión breve que se realiza cada día para monitorizar la evolución del sprint. Tiene una duración de 5 a 15 minutos máximo y se lleva a cabo junto a un tablero o pizarra donde se visualizan las tareas del sprint y el trabajo pendiente.
+## 4. ¿Qué tácticas empíricas utiliza Scrum para gestionar la evolución del proyecto?
+Scrum utiliza estas cuatro tácticas empíricas:
+Revisión de las iteraciones: al finalizar cada sprint se revisa funcionalmente el resultado con todos los implicados.
+Desarrollo incremental: se entrega una parte de producto operativa al final de cada iteración.
+Solapamiento de fases: las distintas fases del desarrollo avanzan de forma simultánea, no secuencial.
+Autogestión: los equipos son autogestionados, con capacidad de decisión para responder rápidamente ante imprevistos.
+## 5. ¿Qué papel juega la colaboración en el ciclo Scrum?
+La colaboración es fundamental en Scrum. Todos los miembros del equipo colaboran de forma abierta según sus capacidades, no según su rol o puesto formal. Mediante la autogestión y la colaboración, el equipo puede asumir las funciones que tradicionalmente realizaba un gestor de proyectos, lo que agiliza la toma de decisiones y permite una respuesta rápida ante imprevistos.
+
