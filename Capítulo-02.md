@@ -81,8 +81,11 @@ Sprint cero: Primer sprint que suele tener objetivos como contrastar la platafor
 # PREGUNTAS DE COMPRENSIÓN 
 ## 1. ¿Cuáles son los componentes del ciclo estándar de Scrum?
 Los componentes del ciclo estándar de Scrum son:
+
 Roles: Desarrollador, Propietario del producto (Product Owner) y Scrum Master.
+
 Artefactos: Pila del producto (Product Backlog), Pila del sprint (Sprint Backlog) e Incremento.
+
 Eventos: Sprint, Reunión de planificación del sprint, Scrum diario, Revisión del sprint y Retrospectiva del sprint.
 ## 2. ¿Qué es el sprint y cuál es su duración recomendada?
 El sprint es cada ciclo de desarrollo o iteración, al final del cual se entrega una parte operativa del producto llamada incremento. La duración recomendada es de una a seis semanas, aunque se sugiere que no exceda de un mes (4 semanas).
