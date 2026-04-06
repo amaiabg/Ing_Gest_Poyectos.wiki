@@ -1,5 +1,65 @@
 
+#GLOSARIO
+## A
+Atención continua a la excelencia: Principio que consiste en emplear técnicas que garanticen la calidad de los productos y servicios y permitan detectar errores con antelación o en el momento de producirse.
 
+## C
+Cadencia y sincronización global: Principio que busca predecir la frecuencia de reuniones y fechas de entrega, por ejemplo sincronizando los sprints de los diferentes equipos.
+
+Claridad: Valor que consiste en la transparencia y la comunicación abierta dentro del equipo y con las partes interesadas.
+
+Confianza: Valor esencial para la agilidad. Implica que la organización confía en sus equipos para autogestionarse y tomar decisiones, y que los equipos confían entre sí y en el propietario del producto.
+
+## D
+Desarrolladores: Los profesionales responsables de mantener un ritmo de trabajo. Deben estar comprometidos con su trabajo, aplicar una mirada crítica para mejorar sus resultados y métodos, y ser conscientes de la importancia de su talento e inteligencia colectiva.
+
+Desarrollo iterativo e incremental: Principio según el cual el producto final no se construye conforme a un plan inicial detallado y completo, sino que se arranca desde un "mínimo viable" sobre el que se van añadiendo incrementos de forma iterativa.
+
+## E
+Entrega de valor: Principio que consiste en la entrega temprana y continua de valor al cliente.
+
+Estructura desjerarquizada: Valor organizativo que favorece la agilidad. Una organización con pocos niveles jerárquicos permite una toma de decisiones más rápida, una comunicación más fluida y una mayor autonomía de los equipos.
+
+## I
+Incremento: Artefacto que facilita el principio de entrega de valor, ya que la presentación de una parte del producto terminada y lista para usarse al final de cada sprint permite comprobar si se está generando valor.
+
+## M
+Mejora continua: Principio según el cual en agilidad se reflexiona con frecuencia sobre los métodos de trabajo, cuestionando su efectividad y adaptándolos. 
+
+## O
+Operativa visible: Principio que establece que la información se comparte con claridad para facilitar la colaboración, identificar impedimentos de forma temprana y permitir que todo el equipo conozca el estado del producto y aporte ideas.
+
+## P
+Personas sobre procesos: Principio fundamental de la agilidad que reconoce que la inteligencia colectiva del equipo y su conocimiento son los responsables directos de la calidad del producto, por encima de los procesos y herramientas empleados.
+
+Pila del producto: Artefacto que facilita la entrega de valor al permitir asumir la variabilidad del entorno de negocio del cliente y centrar los esfuerzos en aquellas historias que aportan mayor valor según las circunstancias.
+
+Pila del sprint: Artefacto que delimita el trabajo de un incremento (sprint) y sirve para marcar el pulso de avance. Es una herramienta de comunicación interna para el equipo que permite conocer el estado del sprint con un golpe de vista, apoyando así el principio de operativa visible.
+
+Propietario del producto: Rol responsable de la pila del producto, quien la gestiona y prioriza los requisitos con actitud proactiva. Es quien hace posible la entrega temprana y continua de valor al representar al cliente y comunicar su visión de forma clara al equipo, facilitando una comunicación honesta y fluida.
+
+Propósito común: Valor organizativo que alinea a todos los miembros del equipo hacia un mismo objetivo. Cuando el equipo comparte un propósito claro, la colaboración se fortalece y los resultados se multiplican.
+
+## R
+Retrospectiva del sprint: Evento que materializa el principio de mejora continua. En ella se analiza no el incremento, sino los métodos de trabajo empleados por el equipo, para decidir qué mantener y qué modificar o eliminar.
+
+Reunión de planificación del sprint: Evento que facilita la entrega de valor, ya que durante esta reunión el equipo y el propietario del producto colaboran de forma directa, profundizando en el conocimiento compartido de la visión del cliente.
+
+Revisión del sprint: Evento que apoya la entrega de valor y la mejora continua. 
+
+Ritmo de trabajo sostenible: Principio que busca alcanzar un ritmo de trabajo que evite la presión al descubrir los retrasos demasiado tarde. Permite que patrocinadores, desarrolladores y usuarios mantengan un ritmo constante de forma indefinida.
+
+## S
+Scrum diario: Evento que apoya el principio de operativa visible. En esta reunión el equipo se ubica, comparte el estado en el que se encuentra su trabajo y colabora, aportando ideas y resolviendo los impedimentos que haya.
+
+Scrum master: Rol que garantiza que el marco scrum funcione. Agrupa la responsabilidad del funcionamiento de scrum, siendo especialmente necesario cuando el propietario del producto o el equipo tienen poca experiencia, o en organizaciones grandes. 
+
+Sprint: Evento que materializa múltiples principios: mejora continua, desarrollo iterativo e incremental, ritmo de trabajo sostenible, operativa visible y cadencia y sincronización global.
+
+## V
+Valoración del talento: Valor organizativo que reconoce que la calidad del resultado depende de la experiencia y motivación de los miembros de la organización, no solo de seguir un proceso de manera correcta. Las empresas ágiles valoran y potencian el talento de sus personas.
+
+Valores: Son los pilares de la cultura organizativa que pueden acelerar o frenar el desarrollo de la agilidad. Incluyen la asertividad, la valoración del talento, la claridad, la confianza, la estructura desjerarquizada y el propósito común. 
 
 
 
