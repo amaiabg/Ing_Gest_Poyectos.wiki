@@ -1,5 +1,5 @@
 
-#GLOSARIO
+# GLOSARIO
 ## A
 Atención continua a la excelencia: Principio que consiste en emplear técnicas que garanticen la calidad de los productos y servicios y permitan detectar errores con antelación o en el momento de producirse.
 
