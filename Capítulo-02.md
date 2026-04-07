@@ -78,7 +78,7 @@ Sprint: Es el núcleo fundamental de scrum, en torno al que se organizan todos l
 
 Sprint cero: Primer sprint que suele tener objetivos como contrastar la plataforma y el diseño, realizando trabajos de diseño o desarrollo de prototipos para contrastar las herramientas o métodos de trabajo previstos antes de comenzar con los incrementos productivos.
 
-## DIAGRAMA
+# DIAGRAMA
 <img width="3194" height="1312" alt="Parte 2" src="https://github.com/user-attachments/assets/86a426d7-1809-47d2-8033-79c41ae7df4f" />
 
 
@@ -103,7 +103,7 @@ Solapamiento de fases: las distintas fases del desarrollo avanzan de forma simul
 Autogestión: los equipos son autogestionados, con capacidad de decisión para responder rápidamente ante imprevistos.
 ## 5. ¿Qué papel juega la colaboración en el ciclo Scrum?
 La colaboración es fundamental en Scrum. Todos los miembros del equipo colaboran de forma abierta según sus capacidades, no según su rol o puesto formal. Mediante la autogestión y la colaboración, el equipo puede asumir las funciones que tradicionalmente realizaba un gestor de proyectos, lo que agiliza la toma de decisiones y permite una respuesta rápida ante imprevistos.
- ## ENLACES
+ # ENLACES
 https://www.youtube.com/watch?v=SIZfzLRGYBA
 https://open.spotify.com/episode/6aa8
 https://open.spotify.com/episode/3a42b4
