@@ -79,7 +79,7 @@ Sprint: Es el núcleo fundamental de scrum, en torno al que se organizan todos l
 Sprint cero: Primer sprint que suele tener objetivos como contrastar la plataforma y el diseño, realizando trabajos de diseño o desarrollo de prototipos para contrastar las herramientas o métodos de trabajo previstos antes de comenzar con los incrementos productivos.
 
 # DIAGRAMA
-<img width="3194" height="1312" alt="Parte 2" src="https://github.com/user-attachments/assets/86a426d7-1809-47d2-8033-79c41ae7df4f" />
+<img width="809" height="394" alt="Parte 2" src="https://github.com/user-attachments/assets/86a426d7-1809-47d2-8033-79c41ae7df4f" />
 
 
 # PREGUNTAS DE COMPRENSIÓN 
