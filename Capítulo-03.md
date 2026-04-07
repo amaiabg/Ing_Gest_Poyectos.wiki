@@ -66,7 +66,7 @@ Valoración del talento: Valor organizativo que reconoce que la calidad del resu
 Valores: Son los pilares de la cultura organizativa que pueden acelerar o frenar el desarrollo de la agilidad. Incluyen la asertividad, la valoración del talento, la claridad, la confianza, la estructura desjerarquizada y el propósito común. 
 
 # DIAGRAMA
-<img width="1920" height="1080" alt="parte 3" src="https://github.com/user-attachments/assets/0058f019-1329-4ded-9196-5820e45cf28b" />
+<img width="809" height="394" alt="parte 3" src="https://github.com/user-attachments/assets/0058f019-1329-4ded-9196-5820e45cf28b" />
 
 
 
