@@ -1,3 +1,7 @@
+# RESUMEN
+## Principios y valores de Scrum
+Scrum se basa en principios ágiles como la entrega temprana y continua de valores, la adaptación al cambio, la colaboración constante con el cliente y la mejora continua del equipo. Promueve trabajar en ciclos cortos y defiende que el éxito depende más de las personas y sus interacciones que de los procesos.
+En cuanto a valores, hay 5 fundamentales: Compromiso, enfoque, apertura, respeto y coraje. Estos valores guían el comportamiento del equipo y permiten que se trabaje de forma efectiva.
 
 # GLOSARIO
 ## A
